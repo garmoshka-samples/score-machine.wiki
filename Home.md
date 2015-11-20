@@ -14,5 +14,3 @@ SQL (mysql, postgres), mongodb, redis, elasticsearch, neo4j,
 git, Linux (ubuntu, suse, freebsd), vagrant, chef, puppet, jenkins,
 PaaS, heroku, openshift, aws
 
-Management skills: manage, hire, train developers (teams up to 20 members)
-Engineering skills: ha, loadballancing, high-load (500K visitors per day), video-streaming, payments processing, real-time chatting
